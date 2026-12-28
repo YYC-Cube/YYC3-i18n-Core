@@ -9,5 +9,12 @@ overrides:
   brace-expansion@>=2: ">=5.0.12"
   esbuild: ">=0.28.1"
   source-map-js: ">=1.2.2"
-  minimatch@<11: ">=11.0.1"
+  # pnpm 的 override 选择器不支持「>=x <=y」复合区间（静默失效），按主版本/单边区间钉
+  minimatch@<11: ">=11.0.8 <12"
+  minimatch@11: ">=11.0.8 <12"
+  cross-spawn@<7.1.0: ">=7.1.0 <8"
+  vite@<8.2.5: ">=8.2.5 <8.3"
+  glob@13: ">=14.0.6 <15"
+  glob@14: ">=14.0.6 <15"
+  semver@7: ">=7.8.6 <8"
   "@vitest/mocker": ">=4.1.12"
